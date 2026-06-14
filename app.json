@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Financial Tracking",
+    "slug": "financial-tracking",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1f36"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.financialtracking.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1f36"
+      },
+      "package": "com.financialtracking.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow Financial Tracking to take receipt photos.",
+          "photosPermission": "Allow Financial Tracking to access receipt photos."
+        }
+      ]
+    ]
+  }
+}
